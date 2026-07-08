@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CabalSpy — Leaderboard (Top KOL / Smart Money / Whale traders)</title>
+  </head>
+  <body>
+    <div class="topbar">
+      <span class="fixed-url">API <b>api.cabalspy.xyz/v1</b></span>
+      <input id="apikey" placeholder="API key" autocomplete="off" spellcheck="false" />
+      <button id="go">Load leaderboard</button>
+      <span class="status"><span id="dot" class="dot"></span><span id="statustext">idle</span></span>
+    </div>
+
+    <div class="page">
+      <!-- Type selector -->
+      <div class="type-bar" id="type-bar">
+        <button class="type-btn active" data-type="kol">KOLs</button>
+        <button class="type-btn" data-type="smart">Smart Money</button>
+        <button class="type-btn" data-type="whale">Whales</button>
+      </div>
+
+      <!-- Controls -->
+      <div class="controls">
+        <div class="controls-left">
+          <div class="filter-box">
+            <select id="sort-by" title="Sort by">
+              <option value="pnl">PnL</option>
+              <option value="roi">Win Rate</option>
+              <option value="txn">Trades</option>
+              <option value="volume">Volume</option>
+              <option value="hold">Avg Hold</option>
+            </select>
+            <button id="sort-order" title="Toggle order">↕</button>
+          </div>
+          <div class="period-pills" id="period-pills">
+            <button data-period="6h">6H</button>
+            <button data-period="1d" class="active">1D</button>
+            <button data-period="7d">7D</button>
+            <button data-period="30d">30D</button>
+          </div>
+        </div>
+        <div class="controls-center">
+          <select id="chain" title="Chain">
+            <option value="SOL" selected>SOLANA</option>
+            <option value="BNB">BNB</option>
+            <option value="BASE">BASE</option>
+            <option value="ETH">ETHEREUM</option>
+          </select>
+        </div>
+        <div class="controls-right">
+          <div class="search-box"><span class="search-ico">⌕</span><input id="search" placeholder="Search by name" maxlength="45" /></div>
+        </div>
+      </div>
+
+      <div id="podium"></div>
+
+      <div class="table-title">Traders</div>
+      <div class="wrap" id="table"></div>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

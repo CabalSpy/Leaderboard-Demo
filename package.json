@@ -1,0 +1,19 @@
+{
+  "name": "cabalspy-leaderboard",
+  "version": "1.0.0",
+  "description": "Example: the CabalSpy KOL / Smart Money / Whale leaderboard, built on the REST API in TypeScript.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "jsdom": "^29.1.1",
+    "tsx": "^4.23.0",
+    "typescript": "^5.5.4",
+    "vite": "^5.4.0"
+  }
+}
