@@ -12,7 +12,7 @@ export const CHAIN_TYPES: Record<string, string[]> = {
   SOL: ['kol', 'smart', 'whale'],
   BNB: ['kol', 'smart'],
   BASE: ['kol', 'smart'],
-  ETH: ['kol'],
+  ETH: ['kol', 'smart'],
 };
 
 export const PERIODS = ['6h', '1d', '7d', '30d'];
