@@ -35,7 +35,7 @@ controls; sort and search update instantly without refetching.
 ## Notes
 
 - Wallet types depend on the chain: Solana has KOL, Smart Money and Whale; BNB, Base,
-  ETH and Robinhood have KOL and Smart Money. The type buttons adjust automatically.
+  and ETH have KOL and Smart Money. The type buttons adjust automatically.
 - Sorting and search run client-side on the loaded data, so they are instant.
 - Changing chain, type or period refetches from the API.
 - Clicking a trader opens their wallet in the chain explorer.
